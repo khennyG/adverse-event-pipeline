@@ -1,0 +1,33 @@
+name: "faers_signals"
+version: "1.0.0"
+config-version: 2
+
+profile: "faers_signals"
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  faers_signals:
+    meddra_pt_soc:
+      +column_types:
+        pt_code: integer
+        pt_name: varchar
+        soc_name: varchar
+
+models:
+  faers_signals:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: table

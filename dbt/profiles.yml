@@ -1,0 +1,10 @@
+# DuckDB profile: the models run against the same faers.duckdb the
+# Python stager registers raw_* views in. `dbt run` from the dbt/ dir
+# needs nothing but dbt-duckdb installed.
+faers_signals:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/processed/faers.duckdb
+      threads: 4

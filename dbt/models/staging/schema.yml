@@ -1,0 +1,48 @@
+version: 2
+
+models:
+  - name: stg_faers_demo
+    description: Typed demographics with age converted to years.
+    columns:
+      - name: primaryid
+        description: FAERS report identifier (legacy ISR mapped in extract).
+        tests: [not_null]
+      - name: caseid
+        description: FDA case grouping identifier.
+        tests: [not_null]
+
+  - name: stg_faers_drug
+    description: Typed drug rows with uppercased names and prod_ai.
+    columns:
+      - name: primaryid
+        tests: [not_null]
+      - name: role_cod
+        description: PS/SS/C/I role of the drug in the report.
+        tests:
+          # warn, not error: real FAERS quarters occasionally carry stray
+          # undocumented codes (2024 has two 'DN' rows); the pipeline only
+          # consumes PS/SS, so stray codes are surfaced, not fatal
+          - accepted_values:
+              values: ["PS", "SS", "C", "I"]
+              config:
+                severity: warn
+
+  - name: stg_faers_reac
+    description: Reactions joined to the curated MedDRA PT-SOC seed.
+    columns:
+      - name: primaryid
+        tests: [not_null]
+      - name: pt
+        tests: [not_null]
+
+  - name: int_deduplicated_cases
+    description: Latest version of each case across all loaded quarters.
+    columns:
+      - name: caseid
+        tests: [not_null, unique]
+
+  - name: mart_contingency_tables
+    description: 2x2 cells per drug-event pair, case-level counts, a >= 3.
+    columns:
+      - name: a
+        tests: [not_null]
