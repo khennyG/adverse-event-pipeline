@@ -50,9 +50,14 @@ def assign_strata(flat: pd.DataFrame, by: str = "age_sex") -> pd.Series:
     if by not in {"age", "sex", "age_sex"}:
         raise ValueError(f"Unsupported stratification: {by}")
 
-    age_band = pd.cut(
-        flat["age_years"], bins=AGE_BANDS, labels=AGE_LABELS, right=False
-    ).astype(str).replace("nan", "age-unknown")
+    # fillna on the categorical, not astype(str).replace("nan", ...):
+    # pandas 3 no longer stringifies NaN, so the replace silently misses
+    age_band = (
+        pd.cut(flat["age_years"], bins=AGE_BANDS, labels=AGE_LABELS, right=False)
+        .cat.add_categories("age-unknown")
+        .fillna("age-unknown")
+        .astype(str)
+    )
     sex = flat["sex"].fillna("U").str.upper().where(lambda s: s.isin(["M", "F"]), "U")
 
     if by == "age":

@@ -221,7 +221,9 @@ class FAERSParser:
             df = df.rename(columns=renames)
 
         for col in df.columns:
-            if df[col].dtype == object:
+            # is_string_dtype, not == object: pandas 3 reads dtype=str
+            # columns as StringDtype, which object comparison misses
+            if pd.api.types.is_string_dtype(df[col]) or df[col].dtype == object:
                 df[col] = df[col].str.strip()
 
         return df

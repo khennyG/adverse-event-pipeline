@@ -76,8 +76,11 @@ class TestModernParsing:
         assert not tables["demo"].empty
 
     def test_all_values_are_strings(self, modern_zip):
+        import pandas as pd
+
         demo = FAERSParser(modern_zip).parse_quarter("2024Q1")["demo"]
-        assert demo["primaryid"].dtype == object
+        # object under pandas 2, StringDtype under pandas 3; both are strings
+        assert pd.api.types.is_string_dtype(demo["primaryid"]) or demo["primaryid"].dtype == object
 
 
 class TestLegacyParsing:
