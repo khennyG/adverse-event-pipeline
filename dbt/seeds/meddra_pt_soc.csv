@@ -1,0 +1,330 @@
+pt_code,pt_name,soc_name
+1,Drug ineffective,General disorders and administration site conditions
+2,Death,General disorders and administration site conditions
+3,Fatigue,General disorders and administration site conditions
+4,Nausea,Gastrointestinal disorders
+5,Headache,Nervous system disorders
+6,Diarrhoea,Gastrointestinal disorders
+7,Dizziness,Nervous system disorders
+8,Vomiting,Gastrointestinal disorders
+9,Dyspnoea,"Respiratory, thoracic and mediastinal disorders"
+10,Pain,General disorders and administration site conditions
+11,Rash,Skin and subcutaneous tissue disorders
+12,Off label use,"Injury, poisoning and procedural complications"
+13,Drug interaction,"Injury, poisoning and procedural complications"
+14,Malaise,General disorders and administration site conditions
+15,Pruritus,Skin and subcutaneous tissue disorders
+16,Arthralgia,Musculoskeletal and connective tissue disorders
+17,Fall,"Injury, poisoning and procedural complications"
+18,Weight decreased,Investigations
+19,Insomnia,Psychiatric disorders
+20,Anxiety,Psychiatric disorders
+21,Depression,Psychiatric disorders
+22,Pyrexia,General disorders and administration site conditions
+23,Asthenia,General disorders and administration site conditions
+24,Abdominal pain,Gastrointestinal disorders
+25,Constipation,Gastrointestinal disorders
+26,Hypertension,Vascular disorders
+27,Myalgia,Musculoskeletal and connective tissue disorders
+28,Pneumonia,Infections and infestations
+29,Anaemia,Blood and lymphatic system disorders
+30,Product dose omission issue,Product issues
+31,Condition aggravated,General disorders and administration site conditions
+32,Drug hypersensitivity,Immune system disorders
+33,Weight increased,Investigations
+34,Alopecia,Skin and subcutaneous tissue disorders
+35,Somnolence,Nervous system disorders
+36,Decreased appetite,Metabolism and nutrition disorders
+37,Pain in extremity,Musculoskeletal and connective tissue disorders
+38,Chest pain,General disorders and administration site conditions
+39,Cough,"Respiratory, thoracic and mediastinal disorders"
+40,Oedema peripheral,General disorders and administration site conditions
+41,Paraesthesia,Nervous system disorders
+42,Tremor,Nervous system disorders
+43,Urinary tract infection,Infections and infestations
+44,Back pain,Musculoskeletal and connective tissue disorders
+45,Palpitations,Cardiac disorders
+46,Hyperhidrosis,Skin and subcutaneous tissue disorders
+47,Abdominal pain upper,Gastrointestinal disorders
+48,Dysgeusia,Nervous system disorders
+49,Confusional state,Psychiatric disorders
+50,Muscle spasms,Musculoskeletal and connective tissue disorders
+51,Hypotension,Vascular disorders
+52,Dry mouth,Gastrointestinal disorders
+53,Vision blurred,Eye disorders
+54,Tachycardia,Cardiac disorders
+55,Dyspepsia,Gastrointestinal disorders
+56,Urticaria,Skin and subcutaneous tissue disorders
+57,Blood glucose increased,Investigations
+58,Loss of consciousness,Nervous system disorders
+59,Syncope,Nervous system disorders
+60,Hallucination,Psychiatric disorders
+61,Renal failure,Renal and urinary disorders
+62,Acute kidney injury,Renal and urinary disorders
+63,Sepsis,Infections and infestations
+64,Cardiac arrest,Cardiac disorders
+65,Myocardial infarction,Cardiac disorders
+66,Cerebrovascular accident,Nervous system disorders
+67,Pulmonary embolism,Vascular disorders
+68,Deep vein thrombosis,Vascular disorders
+69,Gastrointestinal haemorrhage,Gastrointestinal disorders
+70,Pancreatitis,Gastrointestinal disorders
+71,Pancreatitis acute,Gastrointestinal disorders
+72,Hepatotoxicity,Hepatobiliary disorders
+73,Hepatic function abnormal,Hepatobiliary disorders
+74,Liver injury,Hepatobiliary disorders
+75,Drug-induced liver injury,Hepatobiliary disorders
+76,Agranulocytosis,Blood and lymphatic system disorders
+77,Neutropenia,Blood and lymphatic system disorders
+78,Thrombocytopenia,Blood and lymphatic system disorders
+79,Leukopenia,Blood and lymphatic system disorders
+80,Pancytopenia,Blood and lymphatic system disorders
+81,Febrile neutropenia,Blood and lymphatic system disorders
+82,Hypothyroidism,Endocrine disorders
+83,Hyperthyroidism,Endocrine disorders
+84,Adrenal insufficiency,Endocrine disorders
+85,Tardive dyskinesia,Nervous system disorders
+86,Dyskinesia,Nervous system disorders
+87,Extrapyramidal disorder,Nervous system disorders
+88,Seizure,Nervous system disorders
+89,Rhabdomyolysis,Musculoskeletal and connective tissue disorders
+90,Stevens-Johnson syndrome,Skin and subcutaneous tissue disorders
+91,Toxic epidermal necrolysis,Skin and subcutaneous tissue disorders
+92,Drug reaction with eosinophilia and systemic symptoms,Skin and subcutaneous tissue disorders
+93,Anaphylactic reaction,Immune system disorders
+94,Anaphylactic shock,Immune system disorders
+95,Angioedema,Skin and subcutaneous tissue disorders
+96,Electrocardiogram QT prolonged,Investigations
+97,Torsade de pointes,Cardiac disorders
+98,Atrial fibrillation,Cardiac disorders
+99,Cardiac failure,Cardiac disorders
+100,Cardiac failure congestive,Cardiac disorders
+101,Bradycardia,Cardiac disorders
+102,Hyponatraemia,Metabolism and nutrition disorders
+103,Hypokalaemia,Metabolism and nutrition disorders
+104,Hyperkalaemia,Metabolism and nutrition disorders
+105,Hypoglycaemia,Metabolism and nutrition disorders
+106,Hyperglycaemia,Metabolism and nutrition disorders
+107,Diabetic ketoacidosis,Metabolism and nutrition disorders
+108,Dehydration,Metabolism and nutrition disorders
+109,Lactic acidosis,Metabolism and nutrition disorders
+110,Interstitial lung disease,"Respiratory, thoracic and mediastinal disorders"
+111,Pneumonitis,"Respiratory, thoracic and mediastinal disorders"
+112,Pleural effusion,"Respiratory, thoracic and mediastinal disorders"
+113,Respiratory failure,"Respiratory, thoracic and mediastinal disorders"
+114,Pulmonary hypertension,Vascular disorders
+115,Epistaxis,"Respiratory, thoracic and mediastinal disorders"
+116,Haemoptysis,"Respiratory, thoracic and mediastinal disorders"
+117,Suicidal ideation,Psychiatric disorders
+118,Suicide attempt,Psychiatric disorders
+119,Completed suicide,Psychiatric disorders
+120,Aggression,Psychiatric disorders
+121,Agitation,Psychiatric disorders
+122,Psychotic disorder,Psychiatric disorders
+123,Panic attack,Psychiatric disorders
+124,Nightmare,Psychiatric disorders
+125,Abnormal dreams,Psychiatric disorders
+126,Memory impairment,Nervous system disorders
+127,Amnesia,Nervous system disorders
+128,Cognitive disorder,Nervous system disorders
+129,Dementia,Nervous system disorders
+130,Peripheral neuropathy,Nervous system disorders
+131,Neuropathy peripheral,Nervous system disorders
+132,Migraine,Nervous system disorders
+133,Ataxia,Nervous system disorders
+134,Aphasia,Nervous system disorders
+135,Dysarthria,Nervous system disorders
+136,Hypoaesthesia,Nervous system disorders
+137,Balance disorder,Nervous system disorders
+138,Gait disturbance,General disorders and administration site conditions
+139,Feeling abnormal,General disorders and administration site conditions
+140,Chills,General disorders and administration site conditions
+141,Influenza like illness,General disorders and administration site conditions
+142,Injection site pain,General disorders and administration site conditions
+143,Injection site erythema,General disorders and administration site conditions
+144,Injection site reaction,General disorders and administration site conditions
+145,Infusion related reaction,"Injury, poisoning and procedural complications"
+146,Product quality issue,Product issues
+147,Product substitution issue,Product issues
+148,Device malfunction,Product issues
+149,Overdose,"Injury, poisoning and procedural complications"
+150,Intentional overdose,"Injury, poisoning and procedural complications"
+151,Accidental overdose,"Injury, poisoning and procedural complications"
+152,Toxicity to various agents,"Injury, poisoning and procedural complications"
+153,Medication error,"Injury, poisoning and procedural complications"
+154,Product use in unapproved indication,"Injury, poisoning and procedural complications"
+155,Treatment failure,General disorders and administration site conditions
+156,Therapeutic response decreased,General disorders and administration site conditions
+157,Drug withdrawal syndrome,General disorders and administration site conditions
+158,Drug abuse,Psychiatric disorders
+159,Drug dependence,Psychiatric disorders
+160,Blood pressure increased,Investigations
+161,Blood pressure decreased,Investigations
+162,Heart rate increased,Investigations
+163,Blood creatinine increased,Investigations
+164,Alanine aminotransferase increased,Investigations
+165,Aspartate aminotransferase increased,Investigations
+166,Blood bilirubin increased,Investigations
+167,Hepatic enzyme increased,Investigations
+168,Platelet count decreased,Investigations
+169,White blood cell count decreased,Investigations
+170,Haemoglobin decreased,Investigations
+171,International normalised ratio increased,Investigations
+172,Blood potassium increased,Investigations
+173,Blood sodium decreased,Investigations
+174,Troponin increased,Investigations
+175,C-reactive protein increased,Investigations
+176,Renal impairment,Renal and urinary disorders
+177,Haematuria,Renal and urinary disorders
+178,Urinary retention,Renal and urinary disorders
+179,Urinary incontinence,Renal and urinary disorders
+180,Pollakiuria,Renal and urinary disorders
+181,Nephrolithiasis,Renal and urinary disorders
+182,Erectile dysfunction,Reproductive system and breast disorders
+183,Gynaecomastia,Reproductive system and breast disorders
+184,Menstruation irregular,Reproductive system and breast disorders
+185,Amenorrhoea,Reproductive system and breast disorders
+186,Vaginal haemorrhage,Reproductive system and breast disorders
+187,Abortion spontaneous,"Pregnancy, puerperium and perinatal conditions"
+188,Premature baby,"Pregnancy, puerperium and perinatal conditions"
+189,Foetal exposure during pregnancy,"Pregnancy, puerperium and perinatal conditions"
+190,Maternal exposure during pregnancy,"Pregnancy, puerperium and perinatal conditions"
+191,Congenital anomaly,"Congenital, familial and genetic disorders"
+192,Vertigo,Ear and labyrinth disorders
+193,Tinnitus,Ear and labyrinth disorders
+194,Deafness,Ear and labyrinth disorders
+195,Hypoacusis,Ear and labyrinth disorders
+196,Dry eye,Eye disorders
+197,Visual impairment,Eye disorders
+198,Eye pain,Eye disorders
+199,Cataract,Eye disorders
+200,Glaucoma,Eye disorders
+201,Retinal detachment,Eye disorders
+202,Blindness,Eye disorders
+203,Conjunctivitis,Eye disorders
+204,Photophobia,Eye disorders
+205,Uveitis,Eye disorders
+206,Herpes zoster,Infections and infestations
+207,Nasopharyngitis,Infections and infestations
+208,Bronchitis,Infections and infestations
+209,Sinusitis,Infections and infestations
+210,Influenza,Infections and infestations
+211,COVID-19,Infections and infestations
+212,Cellulitis,Infections and infestations
+213,Oral candidiasis,Infections and infestations
+214,Tuberculosis,Infections and infestations
+215,Septic shock,Infections and infestations
+216,Clostridium difficile colitis,Infections and infestations
+217,Gastroenteritis,Infections and infestations
+218,Diverticulitis,Gastrointestinal disorders
+219,Gastrooesophageal reflux disease,Gastrointestinal disorders
+220,Gastritis,Gastrointestinal disorders
+221,Gastric ulcer,Gastrointestinal disorders
+222,Duodenal ulcer,Gastrointestinal disorders
+223,Melaena,Gastrointestinal disorders
+224,Haematochezia,Gastrointestinal disorders
+225,Rectal haemorrhage,Gastrointestinal disorders
+226,Mouth ulceration,Gastrointestinal disorders
+227,Stomatitis,Gastrointestinal disorders
+228,Dysphagia,Gastrointestinal disorders
+229,Flatulence,Gastrointestinal disorders
+230,Abdominal distension,Gastrointestinal disorders
+231,Abdominal discomfort,Gastrointestinal disorders
+232,Ileus,Gastrointestinal disorders
+233,Intestinal obstruction,Gastrointestinal disorders
+234,Intestinal perforation,Gastrointestinal disorders
+235,Colitis,Gastrointestinal disorders
+236,Eructation,Gastrointestinal disorders
+237,Gastroparesis,Gastrointestinal disorders
+238,Hepatitis,Hepatobiliary disorders
+239,Hepatic failure,Hepatobiliary disorders
+240,Jaundice,Hepatobiliary disorders
+241,Cholecystitis,Hepatobiliary disorders
+242,Cholelithiasis,Hepatobiliary disorders
+243,Hyperbilirubinaemia,Hepatobiliary disorders
+244,Osteoporosis,Musculoskeletal and connective tissue disorders
+245,Osteonecrosis,Musculoskeletal and connective tissue disorders
+246,Osteonecrosis of jaw,Musculoskeletal and connective tissue disorders
+247,Bone pain,Musculoskeletal and connective tissue disorders
+248,Muscular weakness,Musculoskeletal and connective tissue disorders
+249,Musculoskeletal pain,Musculoskeletal and connective tissue disorders
+250,Neck pain,Musculoskeletal and connective tissue disorders
+251,Tendon rupture,Musculoskeletal and connective tissue disorders
+252,Tendonitis,Musculoskeletal and connective tissue disorders
+253,Arthritis,Musculoskeletal and connective tissue disorders
+254,Fracture,"Injury, poisoning and procedural complications"
+255,Femur fracture,"Injury, poisoning and procedural complications"
+256,Hip fracture,"Injury, poisoning and procedural complications"
+257,Contusion,"Injury, poisoning and procedural complications"
+258,Skin laceration,"Injury, poisoning and procedural complications"
+259,Head injury,"Injury, poisoning and procedural complications"
+260,Erythema,Skin and subcutaneous tissue disorders
+261,Dermatitis,Skin and subcutaneous tissue disorders
+262,Dermatitis allergic,Skin and subcutaneous tissue disorders
+263,Rash maculo-papular,Skin and subcutaneous tissue disorders
+264,Rash pruritic,Skin and subcutaneous tissue disorders
+265,Rash erythematous,Skin and subcutaneous tissue disorders
+266,Blister,Skin and subcutaneous tissue disorders
+267,Skin exfoliation,Skin and subcutaneous tissue disorders
+268,Photosensitivity reaction,Skin and subcutaneous tissue disorders
+269,Dry skin,Skin and subcutaneous tissue disorders
+270,Swelling face,Skin and subcutaneous tissue disorders
+271,Night sweats,Skin and subcutaneous tissue disorders
+272,Petechiae,Skin and subcutaneous tissue disorders
+273,Purpura,Vascular disorders
+274,Haemorrhage,Vascular disorders
+275,Haematoma,Vascular disorders
+276,Hot flush,Vascular disorders
+277,Flushing,Vascular disorders
+278,Thrombosis,Vascular disorders
+279,Embolism,Vascular disorders
+280,Aortic aneurysm,Vascular disorders
+281,Vasculitis,Vascular disorders
+282,Neoplasm malignant,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+283,Breast cancer,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+284,Lung neoplasm malignant,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+285,Prostate cancer,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+286,Pancreatic carcinoma,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+287,Lymphoma,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+288,Leukaemia,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+289,Skin cancer,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+290,Melanoma,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+291,Bladder cancer,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+292,Thyroid cancer,"Neoplasms benign, malignant and unspecified (incl cysts and polyps)"
+293,Hospitalisation,Social circumstances
+294,Immobile,Social circumstances
+295,Loss of personal independence in daily activities,Social circumstances
+296,Surgery,Surgical and medical procedures
+297,Hospice care,Surgical and medical procedures
+298,Drug ineffective for unapproved indication,"Injury, poisoning and procedural complications"
+299,Inappropriate schedule of product administration,"Injury, poisoning and procedural complications"
+300,Wrong technique in product usage process,"Injury, poisoning and procedural complications"
+301,Product preparation issue,Product issues
+302,Needle issue,Product issues
+303,Oropharyngeal pain,"Respiratory, thoracic and mediastinal disorders"
+304,Nasal congestion,"Respiratory, thoracic and mediastinal disorders"
+305,Wheezing,"Respiratory, thoracic and mediastinal disorders"
+306,Asthma,"Respiratory, thoracic and mediastinal disorders"
+307,Chronic obstructive pulmonary disease,"Respiratory, thoracic and mediastinal disorders"
+308,Sleep apnoea syndrome,"Respiratory, thoracic and mediastinal disorders"
+309,Hypersensitivity,Immune system disorders
+310,Autoimmune disorder,Immune system disorders
+311,Systemic lupus erythematosus,Musculoskeletal and connective tissue disorders
+312,Psoriasis,Skin and subcutaneous tissue disorders
+313,Multiple sclerosis relapse,Nervous system disorders
+314,Parkinsonism,Nervous system disorders
+315,Restless legs syndrome,Nervous system disorders
+316,Serotonin syndrome,Nervous system disorders
+317,Neuroleptic malignant syndrome,Nervous system disorders
+318,Encephalopathy,Nervous system disorders
+319,Guillain-Barre syndrome,Nervous system disorders
+320,Posterior reversible encephalopathy syndrome,Nervous system disorders
+321,Cytokine release syndrome,Immune system disorders
+322,Graft versus host disease,Immune system disorders
+323,Transplant rejection,Immune system disorders
+324,Blood test abnormal,Investigations
+325,Weight fluctuation,Investigations
+326,Thyroid function test abnormal,Investigations
+327,Ejection fraction decreased,Investigations
+328,Glomerular filtration rate decreased,Investigations
+329,Mobility decreased,Musculoskeletal and connective tissue disorders
