@@ -1,0 +1,86 @@
+[
+  {
+    "gate": "post_signal",
+    "check": "positive controls: >= 4/6 detected",
+    "passed": true,
+    "severity": "halt",
+    "detail": "detected 6: ['WARFARIN-GASTROINTESTINAL HAEMORRHAGE', 'CLOZAPINE-AGRANULOCYTOSIS', 'AMIODARONE-HYPOTHYROIDISM', 'METOCLOPRAMIDE-TARDIVE DYSKINESIA', 'ATORVASTATIN-RHABDOMYOLYSIS', 'ALLOPURINOL-STEVENS-JOHNSON SYNDROME']; missed: none"
+  },
+  {
+    "gate": "post_signal",
+    "check": "no negative ratio estimates",
+    "passed": true,
+    "severity": "halt",
+    "detail": "0 negative values"
+  },
+  {
+    "gate": "post_signal",
+    "check": "confidence interval ordering",
+    "passed": true,
+    "severity": "halt",
+    "detail": "0 pairs with lower > upper"
+  },
+  {
+    "gate": "post_signal",
+    "check": "p-values in [0, 1]",
+    "passed": true,
+    "severity": "halt",
+    "detail": "0 out-of-range p-values"
+  },
+  {
+    "gate": "post_signal",
+    "check": "positive controls: >= 4/6 detected",
+    "passed": true,
+    "severity": "halt",
+    "detail": "detected 6: ['WARFARIN-GASTROINTESTINAL HAEMORRHAGE', 'CLOZAPINE-AGRANULOCYTOSIS', 'AMIODARONE-HYPOTHYROIDISM', 'METOCLOPRAMIDE-TARDIVE DYSKINESIA', 'ATORVASTATIN-RHABDOMYOLYSIS', 'ALLOPURINOL-STEVENS-JOHNSON SYNDROME']; missed: none"
+  },
+  {
+    "gate": "post_signal",
+    "check": "no negative ratio estimates",
+    "passed": true,
+    "severity": "halt",
+    "detail": "0 negative values"
+  },
+  {
+    "gate": "post_signal",
+    "check": "confidence interval ordering",
+    "passed": true,
+    "severity": "halt",
+    "detail": "0 pairs with lower > upper"
+  },
+  {
+    "gate": "post_signal",
+    "check": "p-values in [0, 1]",
+    "passed": true,
+    "severity": "halt",
+    "detail": "0 out-of-range p-values"
+  },
+  {
+    "gate": "post_signal",
+    "check": "positive controls: >= 4/6 detected",
+    "passed": true,
+    "severity": "halt",
+    "detail": "detected 6: ['WARFARIN-GASTROINTESTINAL HAEMORRHAGE', 'CLOZAPINE-AGRANULOCYTOSIS', 'AMIODARONE-HYPOTHYROIDISM', 'METOCLOPRAMIDE-TARDIVE DYSKINESIA', 'ATORVASTATIN-RHABDOMYOLYSIS', 'ALLOPURINOL-STEVENS-JOHNSON SYNDROME']; missed: none"
+  },
+  {
+    "gate": "post_signal",
+    "check": "no negative ratio estimates",
+    "passed": true,
+    "severity": "halt",
+    "detail": "0 negative values"
+  },
+  {
+    "gate": "post_signal",
+    "check": "confidence interval ordering",
+    "passed": true,
+    "severity": "halt",
+    "detail": "0 pairs with lower > upper"
+  },
+  {
+    "gate": "post_signal",
+    "check": "p-values in [0, 1]",
+    "passed": true,
+    "severity": "halt",
+    "detail": "0 out-of-range p-values"
+  }
+]

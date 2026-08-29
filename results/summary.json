@@ -1,0 +1,19 @@
+{
+  "quarters": [
+    "2024Q1",
+    "2024Q2",
+    "2024Q3",
+    "2024Q4"
+  ],
+  "cases": 1214808,
+  "ingredients": 4749,
+  "preferred_terms": 16504,
+  "pairs_scored": 472082,
+  "signals_prr": 288151,
+  "signals_ror": 307163,
+  "signals_ic": 319586,
+  "signals_ebgm": 281369,
+  "signals_all_methods": 279147,
+  "fdr_significant": 324183,
+  "confounded_in_top": 77
+}

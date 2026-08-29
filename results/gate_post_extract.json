@@ -1,0 +1,562 @@
+[
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/demo: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/demo: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "406,184 rows (minimum 100,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/demo: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/drug: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/drug: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,909,327 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/drug: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/reac: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/reac: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,445,416 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/reac: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/demo: primaryid uniqueness",
+    "passed": true,
+    "severity": "warn",
+    "detail": "unique"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/demo: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/demo: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "397,119 rows (minimum 100,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/demo: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/drug: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/drug: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,888,937 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/drug: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/reac: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/reac: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,445,044 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/reac: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/demo: primaryid uniqueness",
+    "passed": true,
+    "severity": "warn",
+    "detail": "unique"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/demo: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/demo: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "405,513 rows (minimum 100,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/demo: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/drug: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/drug: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,907,293 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/drug: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/reac: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/reac: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,431,718 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/reac: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/demo: primaryid uniqueness",
+    "passed": true,
+    "severity": "warn",
+    "detail": "unique"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/demo: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/demo: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "410,849 rows (minimum 100,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/demo: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/drug: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/drug: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "2,030,938 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/drug: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/reac: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/reac: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,472,750 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/reac: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/demo: primaryid uniqueness",
+    "passed": true,
+    "severity": "warn",
+    "detail": "unique"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/demo: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/demo: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "406,184 rows (minimum 100,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/demo: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/drug: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/drug: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,909,327 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/drug: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/reac: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/reac: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,445,416 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/reac: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q1/demo: primaryid uniqueness",
+    "passed": true,
+    "severity": "warn",
+    "detail": "unique"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/demo: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/demo: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "397,119 rows (minimum 100,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/demo: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/drug: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/drug: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,888,937 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/drug: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/reac: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/reac: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,445,044 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/reac: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q2/demo: primaryid uniqueness",
+    "passed": true,
+    "severity": "warn",
+    "detail": "unique"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/demo: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/demo: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "405,513 rows (minimum 100,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/demo: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/drug: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/drug: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,907,293 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/drug: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/reac: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/reac: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,431,718 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/reac: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q3/demo: primaryid uniqueness",
+    "passed": true,
+    "severity": "warn",
+    "detail": "unique"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/demo: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/demo: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "410,849 rows (minimum 100,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/demo: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/drug: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/drug: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "2,030,938 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/drug: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/reac: required columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "all present"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/reac: row count",
+    "passed": true,
+    "severity": "halt",
+    "detail": "1,472,750 rows (minimum 300,000)"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/reac: no all-null key columns",
+    "passed": true,
+    "severity": "halt",
+    "detail": "ok"
+  },
+  {
+    "gate": "post_extract",
+    "check": "2024Q4/demo: primaryid uniqueness",
+    "passed": true,
+    "severity": "warn",
+    "detail": "unique"
+  }
+]

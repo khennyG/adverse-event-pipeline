@@ -1,0 +1,226 @@
+[
+  {
+    "gate": "post_transform",
+    "check": "2024Q1: drug normalization coverage >= 85%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "100.0% of drug mentions mapped"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q1: dedup rate plausible (0-40%)",
+    "passed": true,
+    "severity": "halt",
+    "detail": "18.4% of reports removed as duplicates"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q1: SOC coding coverage >= 60%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "79.2% of reaction mentions rolled up to a SOC"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q1: flat table non-empty",
+    "passed": true,
+    "severity": "halt",
+    "detail": "5,842,060 rows"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q2: drug normalization coverage >= 85%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "100.0% of drug mentions mapped"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q2: dedup rate plausible (0-40%)",
+    "passed": true,
+    "severity": "halt",
+    "detail": "17.0% of reports removed as duplicates"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q2: SOC coding coverage >= 60%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "78.9% of reaction mentions rolled up to a SOC"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q2: flat table non-empty",
+    "passed": true,
+    "severity": "halt",
+    "detail": "6,820,704 rows"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q3: drug normalization coverage >= 85%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "100.0% of drug mentions mapped"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q3: dedup rate plausible (0-40%)",
+    "passed": true,
+    "severity": "halt",
+    "detail": "17.7% of reports removed as duplicates"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q3: SOC coding coverage >= 60%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "79.0% of reaction mentions rolled up to a SOC"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q3: flat table non-empty",
+    "passed": true,
+    "severity": "halt",
+    "detail": "6,796,247 rows"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q4: drug normalization coverage >= 85%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "100.0% of drug mentions mapped"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q4: dedup rate plausible (0-40%)",
+    "passed": true,
+    "severity": "halt",
+    "detail": "18.3% of reports removed as duplicates"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q4: SOC coding coverage >= 60%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "78.3% of reaction mentions rolled up to a SOC"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q4: flat table non-empty",
+    "passed": true,
+    "severity": "halt",
+    "detail": "7,166,509 rows"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q1: drug normalization coverage >= 85%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "100.0% of drug mentions mapped"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q1: dedup rate plausible (0-40%)",
+    "passed": true,
+    "severity": "halt",
+    "detail": "18.4% of reports removed as duplicates"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q1: SOC coding coverage >= 60%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "79.2% of reaction mentions rolled up to a SOC"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q1: flat table non-empty",
+    "passed": true,
+    "severity": "halt",
+    "detail": "5,526,752 rows"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q2: drug normalization coverage >= 85%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "100.0% of drug mentions mapped"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q2: dedup rate plausible (0-40%)",
+    "passed": true,
+    "severity": "halt",
+    "detail": "17.0% of reports removed as duplicates"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q2: SOC coding coverage >= 60%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "78.9% of reaction mentions rolled up to a SOC"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q2: flat table non-empty",
+    "passed": true,
+    "severity": "halt",
+    "detail": "6,417,202 rows"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q3: drug normalization coverage >= 85%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "100.0% of drug mentions mapped"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q3: dedup rate plausible (0-40%)",
+    "passed": true,
+    "severity": "halt",
+    "detail": "17.7% of reports removed as duplicates"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q3: SOC coding coverage >= 60%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "79.0% of reaction mentions rolled up to a SOC"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q3: flat table non-empty",
+    "passed": true,
+    "severity": "halt",
+    "detail": "6,428,468 rows"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q4: drug normalization coverage >= 85%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "100.0% of drug mentions mapped"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q4: dedup rate plausible (0-40%)",
+    "passed": true,
+    "severity": "halt",
+    "detail": "18.3% of reports removed as duplicates"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q4: SOC coding coverage >= 60%",
+    "passed": true,
+    "severity": "warn",
+    "detail": "78.3% of reaction mentions rolled up to a SOC"
+  },
+  {
+    "gate": "post_transform",
+    "check": "2024Q4: flat table non-empty",
+    "passed": true,
+    "severity": "halt",
+    "detail": "6,868,499 rows"
+  }
+]
