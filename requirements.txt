@@ -1,0 +1,34 @@
+# Runtime dependencies. Dev/CI tooling lives in requirements-dev.txt.
+
+# Core
+python-dotenv>=1.0
+pydantic>=2.5
+pydantic-settings>=2.1
+click>=8.1
+loguru>=0.7
+
+# Data processing
+pandas>=2.1
+pyarrow>=14.0
+numpy>=1.26
+duckdb>=0.10
+
+# Signal detection
+scipy>=1.11
+
+# Drug name normalization
+httpx>=0.25       # RxNorm (RxNav) API
+rapidfuzz>=3.5    # fuzzy matching for misspellings
+
+# API
+fastapi>=0.104
+uvicorn>=0.24
+slowapi>=0.1.9    # per-IP rate limiting
+
+# Dashboard + visualization
+streamlit>=1.28
+plotly>=5.18
+
+# PostgreSQL deployment path (Docker Compose)
+sqlalchemy>=2.0
+psycopg2-binary>=2.9

@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Environment and secrets
+.env
+*.pem
+*.key
+
+# Local build instructions, never published
+notes/
+.tooling/
+
+# Raw and processed data never enter git; the pipeline regenerates them
+# and the pipeline workflow uploads the scored parquet as a CI artifact.
+data/
+*.zip
+*.duckdb
+
+# Large derived results (small summaries in results/ ARE committed)
+results/signals.parquet
+
+# Database
+*.db
+*.sqlite3
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+logs/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/

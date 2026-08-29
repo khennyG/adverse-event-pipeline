@@ -1,0 +1,51 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: faers-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-faers}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-faers_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-faers_signals}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./sql/schema:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-faers}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: faers-api
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-faers}:${POSTGRES_PASSWORD:-faers_dev}@postgres:5432/${POSTGRES_DB:-faers_signals}
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: uvicorn src.api.main:app --host 0.0.0.0 --port 8000 --reload
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: faers-dashboard
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-faers}:${POSTGRES_PASSWORD:-faers_dev}@postgres:5432/${POSTGRES_DB:-faers_signals}
+    ports:
+      - "8501:8501"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: streamlit run src/dashboard/app.py --server.port 8501
+
+volumes:
+  pgdata:

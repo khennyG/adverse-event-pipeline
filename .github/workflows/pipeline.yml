@@ -1,0 +1,125 @@
+# Runs the real pipeline on real FAERS data inside the runner, then
+# commits the small derived outputs (results, figures, executed
+# notebooks) back to the repository. Raw FAERS files and the full flat
+# tables never enter git; the scored-pairs parquet is uploaded as a
+# workflow artifact.
+#
+# Scheduled quarterly: the FDA publishes each quarter's extract roughly
+# one month after quarter end, so the 15th of the following month is a
+# safe pull date.
+
+name: Pipeline
+
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: First quarter (e.g. 2024Q1)
+        default: "2024Q1"
+      end:
+        description: Last quarter (e.g. 2024Q4)
+        default: "2024Q4"
+      api_budget:
+        description: Max RxNorm API lookups per quarter
+        default: "2500"
+  schedule:
+    - cron: "0 6 15 2,5,8,11 *"
+
+permissions:
+  contents: write
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Restore RxNorm cache
+        uses: actions/cache@v4
+        with:
+          path: data/processed/rxnorm_cache.json
+          key: rxnorm-cache-${{ github.run_id }}
+          restore-keys: rxnorm-cache-
+
+      - name: Resolve quarter range
+        id: quarters
+        run: |
+          START="${{ github.event.inputs.start || '2024Q1' }}"
+          END="${{ github.event.inputs.end || '2024Q4' }}"
+          echo "start=$START" >> "$GITHUB_OUTPUT"
+          echo "end=$END" >> "$GITHUB_OUTPUT"
+
+      - name: Download FAERS quarters
+        run: |
+          python -m src.main download \
+            --start "${{ steps.quarters.outputs.start }}" \
+            --end "${{ steps.quarters.outputs.end }}"
+
+      - name: Transform quarters
+        run: |
+          python - <<'EOF'
+          import subprocess, sys
+          sys.path.insert(0, "scripts")
+          from download_faers import quarter_range
+          budget = "${{ github.event.inputs.api_budget || '2500' }}"
+          for q in quarter_range("${{ steps.quarters.outputs.start }}",
+                                 "${{ steps.quarters.outputs.end }}"):
+              subprocess.run(
+                  [sys.executable, "-m", "src.main", "transform",
+                   "--quarter", q, "--api-budget", budget],
+                  check=True,
+              )
+          EOF
+
+      - name: Signal detection
+        run: python -m src.main detect
+
+      - name: dbt models and tests
+        working-directory: dbt
+        run: |
+          dbt seed --profiles-dir .
+          dbt run --profiles-dir .
+          dbt test --profiles-dir .
+
+      - name: Render figures
+        run: python scripts/make_figures.py
+
+      - name: Execute notebooks
+        run: |
+          for nb in notebooks/*.ipynb; do
+            jupyter nbconvert --to notebook --execute --inplace \
+              --ExecutePreprocessor.timeout=1800 "$nb"
+          done
+
+      - name: Upload full results artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: signals-parquet
+          path: |
+            results/signals.parquet
+            results/confounding_screen.csv
+          retention-days: 90
+
+      - name: Commit derived outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/img docs/interactive notebooks results/summary.json \
+                  results/signals_top1000.csv results/positive_controls.csv \
+                  results/confounding_screen.csv results/quarterly_volume.csv \
+                  results/gate_*.json
+          if git diff --cached --quiet; then
+            echo "No output changes to commit"
+          else
+            git commit -m "Pipeline run: ${{ steps.quarters.outputs.start }}-${{ steps.quarters.outputs.end }} ($(date -u +%Y-%m-%d))"
+            git push
+          fi

@@ -1,0 +1,15 @@
+# Development, CI, and pipeline-run tooling
+-r requirements.txt
+
+pytest>=7.4
+pytest-cov>=4.1
+ruff>=0.4
+mypy>=1.8
+
+# dbt models run against DuckDB
+dbt-duckdb>=1.7
+
+# Figure rendering and notebook execution in the pipeline workflow
+kaleido==0.2.1
+jupyter>=1.0
+nbconvert>=7.0
